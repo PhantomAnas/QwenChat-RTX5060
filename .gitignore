@@ -1,0 +1,12 @@
+# created by setup.ps1 / at runtime (not part of the repo)
+engine/
+venv/
+searxng/
+searxng-venv/
+searxng-settings.yml
+browser/
+logs/
+settings.json
+qwenchat.ico
+__pycache__/
+*.gguf

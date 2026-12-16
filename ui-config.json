@@ -1,0 +1,5 @@
+{
+  "mcpServers": "[{\"id\": \"qwenchat-web\", \"name\": \"Web search\", \"displayName\": \"Web search\", \"url\": \"http://127.0.0.1:8899/mcp\", \"enabled\": true, \"useProxy\": false}]",
+  "enableMcp": true,
+  "agenticAutoCompact": true
+}
